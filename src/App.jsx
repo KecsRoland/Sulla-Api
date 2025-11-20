@@ -22,11 +22,13 @@ export const App = () => {
 };
 
 const ListaKomponens = ({ elemek }) => {
-  <ol>
-    {elemek.map((elem,index) => (
-      <li key={index}>{elem.name} - {elem.email}</li>
-    ))}
-  </ol>
+  return (
+    <ol>
+      {elemek.map((elem, index) => (
+        <li key={index}>{elem.name} - {elem.email}</li>
+      ))}
+    </ol>
+  )
 }
 
 export default App
